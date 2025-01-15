@@ -1,1 +1,1 @@
-Welcome to the AzureFunction wiki!
+Welcome to the AzureFunction wiki! 12
