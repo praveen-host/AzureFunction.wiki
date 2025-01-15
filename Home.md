@@ -1,1 +1,1 @@
-Welcome to the AzureFunction wiki! 123
+Welcome to the AzureFunction wiki! 1234
